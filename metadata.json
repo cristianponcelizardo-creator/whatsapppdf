@@ -1,0 +1,6 @@
+{
+  "name": "Agente IA WhatsApp PDF",
+  "description": "Un agente inteligente de IA que analiza o genera presupuestos, facturas y recordatorios en PDF, redacta mensajes personalizados y los envía por WhatsApp con historial persistente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
